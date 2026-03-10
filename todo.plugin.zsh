@@ -1,8 +1,10 @@
 # -*- mode: sh; eval: (sh-set-shell "zsh") -*-
 #
-# Plugin Name: todo
-# Description: Zsh plugin to provide todo command to list TODO comments in files.
-# Repository: https://github.com/johnstonskj/zsh-todo-plugin
+# @name: todo
+# @brief: Provide `todo` alias to show `TODO` comments in files.
+# @repository: https://github.com/johnstonskj/zsh-todo-plugin
+# @version: 0.1.1
+# @license: MIT AND Apache-2.0
 #
 # Public variables:
 #
