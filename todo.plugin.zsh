@@ -12,7 +12,7 @@
 #
 
 function todo_plugin_init() {
-    @zplugins_define_alias todo todo "find . -type f\
+    zplugins_define_alias todo todo "find . -type f\
         | xargs grep -n 'TODO:'\
         | sed $'1i\\\\\nFILE:LINE:MEMO:COMMENT\n'\
         | sed -r 's/:[ ]+[^T]*/:/'\
